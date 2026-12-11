@@ -97,11 +97,7 @@
     .education-card strong { display: block; font-size: 1rem; }
     .education-card p { color: var(--muted); font-size: .88rem; margin: 7px 0; }
     .education-card span { color: var(--accent); font-weight: 800; font-size: .88rem; }
-    .resume-panel { padding: 26px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .resume-panel p { color: var(--muted); margin: 6px 0 0; }
-    .resume-links { display: flex; flex-wrap: wrap; gap: 10px; }
-    .resume-links .btn { font-size: .85rem; }
-    .contact-card { padding: 32px; background: var(--dark); color: white; border-radius: 22px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.contact-card { padding: 32px; background: var(--dark); color: white; border-radius: 22px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .contact-card p { color: #aeb7c8; margin: 8px 0 0; }
     .contact-card .btn { border: 0; }
     footer { padding: 28px 0 38px; color: var(--muted); font-size: .86rem; }
@@ -111,8 +107,7 @@
       .profile-card { max-width: 430px; }
       .skills-grid { grid-template-columns: repeat(2, 1fr); }
       .education-grid { grid-template-columns: 1fr; }
-      .resume-panel, .contact-card { align-items: flex-start; flex-direction: column; }
-    }
+}
     @media (max-width: 620px) {
       .container { width: min(100% - 30px, 1080px); }
       nav { min-height: 64px; }
@@ -125,9 +120,7 @@
       .section-head { display: block; }
       .section-intro { margin-top: 12px; }
       .profile-meta { grid-template-columns: 1fr 1fr; }
-      .resume-links { width: 100%; }
-      .resume-links .btn { flex: 1 1 100%; }
-    }
+}
   </style>
 </head>
 <body>
@@ -318,25 +311,7 @@
         </div>
       </div>
     </section>
-
-    <section id="resumes">
-      <div class="container">
-        <div class="card resume-panel">
-          <div>
-            <div class="kicker">Resume</div>
-            <h2 class="section-title">Choose a role-specific resume</h2>
-            <p>Download the version that best matches the role you're applying for.</p>
-          </div>
-          <div class="resume-links">
-            <a class="btn" href="resumes/Sham-B-Full-Stack-Web-Developer-Resume.pdf" target="_blank">Full Stack / Web Developer PDF ↗</a>
-            <a class="btn" href="resumes/Sham-B-Python-Developer-Resume.pdf" target="_blank">Python Developer PDF ↗</a>
-            <a class="btn" href="resumes/Sham-B-UI-UX-Design-Intern-Resume.pdf" target="_blank">UI/UX Intern PDF ↗</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
+<section id="contact">
       <div class="container">
         <div class="contact-card">
           <div>
